@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Senac</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo">
+                        <img src="/img/logo senac.png" alt="Logo Senac">
+                    </div>
+                    <div class="logo-text">
+                        
+                    </div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="graduacao.html">Graduação</a></li>
+                        <li><a href="pos-graduacao.html">Pós-Graduação</a></li>
+                        <li><a href="cursos-livres.html">Cursos Livres</a></li>
+                        <li><a href="contato.html" class="active">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contato-section">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contato-content">
+                <div class="contato-info">
+                    <div class="contato-item">
+                        <h3>Telefone</h3>
+                        <p>(61) 3771-9800</p>
+                    </div>
+                    <div class="contato-item">
+                        <h3>E-mail</h3>
+                        <p>nuadis.faculdade@df.senac.br</p>
+                    </div>
+                    <div class="contato-item">
+                        <h3>Endereço</h3>
+                        <p>913 Asa Sul<br>Brasília - DF</p>
+                    </div>
+                    <div class="contato-item">
+                        <h3>Horário de Atendimento</h3>
+                        <p>Segunda a Sexta: 8h às 22h<br>Sábado: 8h às 12h</p>
+                    </div>
+                </div>
+                
+                <div class="form-container">
+                    <h3>Envie sua Mensagem</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="assunto">Assunto</label>
+                            <select id="assunto" name="assunto" required>
+                                <option value="">Selecione um assunto</option>
+                                <option value="graduacao">Graduação</option>
+                                <option value="pos-graduacao">Pós-Graduação</option>
+                                <option value="cursos-livres">Cursos Livres</option>
+                                <option value="outros">Outros</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="unidades-section">
+                <h3>Nossas Unidades</h3>
+                <div class="unidades-grid">
+                    <div class="unidade-card">
+                        <h4>Edifício Sede 913 Sul</h4>
+                        <p>913 Asa Sul, Brasília - DF</p>
+                        <p>Telefone: (61) 3771-9800</p>
+                    </div>
+                    
+                    <div class="unidade-card">
+                        <h4>Campus Jessé Freire</h4>
+                        <p>SCES Trecho 2, Brasília - DF</p>
+                        <p>Telefone: (61) 3771-9900</p>
+                    </div>
+                    
+                    <div class="unidade-card">
+                        <h4>Pátio Brasil</h4>
+                        <p>SCS Qd. 7, Asa Sul, Brasília - DF</p>
+                        <p>Telefone: (61) 3771-9700</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sobre o Senac</h4>
+                    <ul>
+                        <li><a href="#">Nossa História</a></li>
+                        <li><a href="#">Missão e Valores</a></li>
+                        <li><a href="#">Unidades</a></li>
+                        <li><a href="#">Trabalhe Conosco</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Cursos</h4>
+                    <ul>
+                        <li><a href="graduacao.html">Graduação</a></li>
+                        <li><a href="pos-graduacao.html">Pós-Graduação</a></li>
+                        <li><a href="cursos-livres.html">Cursos Livres</a></li>
+                        <li><a href="#">Educação a Distância</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><a href="contato.html">Fale Conosco</a></li>
+                        <li><a href="contato.html">Ouvidoria</a></li>
+                        <li><a href="contato.html">Tire suas Dúvidas</a></li>
+                        <li><a href="contato.html">Agende uma Visita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Senac - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/contato.js"></script>
+</body>
+</html>

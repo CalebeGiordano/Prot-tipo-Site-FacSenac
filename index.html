@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Educação - Senac</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo">
+                        <img src="/site-faculdade/img/logo senac.png" alt="Logo Senac">
+                    </div>
+                    <div class="logo-text">
+                    
+                    </div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="graduacao.html">Graduação</a></li>
+                        <li><a href="pos-graduacao.html">Pós-Graduação</a></li>
+                        <li><a href="cursos-livres.html">Cursos Livres</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Início com Carrossel -->
+    <section id="inicio" class="carousel">
+        <div class="carousel-slides">
+            <!-- SLIDE 1 -->
+            <div class="carousel-slide" style="background: linear-gradient(rgba(0, 74, 141, 0.7), rgba(0, 74, 141, 0.7)), url('img/1.jpeg') center/cover;">
+                <div class="carousel-content">
+                    <h2>Transforme seu futuro com a Senac</h2>
+                    <p>Mais de 70 anos formando profissionais de excelência para o mercado de trabalho</p>
+                    <a href="graduacao.html" class="carousel-btn">Conheça nossos cursos</a>
+                </div>
+            </div>
+            
+            <!-- SLIDE 2 -->
+            <div class="carousel-slide" style="background: linear-gradient(rgba(0, 74, 141, 0.7), rgba(0, 74, 141, 0.7)), url('img/2.jpg') center/cover;">
+                <div class="carousel-content">
+                    <h2>Infraestrutura de Ponta</h2>
+                    <p>Laboratórios modernos, bibliotecas atualizadas e professores qualificados</p>
+                    <a href="contato.html" class="carousel-btn">Visite nossas instalações</a>
+                </div>
+            </div>
+            
+            <!-- SLIDE 3 -->
+            <div class="carousel-slide" style="background: linear-gradient(rgba(0, 74, 141, 0.7), rgba(0, 74, 141, 0.7)), url('img/3.png') center/cover;">
+                <div class="carousel-content">
+                    <h2>Conectado com o Mercado</h2>
+                    <p>Parcerias com empresas para estágios e oportunidades de emprego</p>
+                    <a href="contato.html" class="carousel-btn">Veja as oportunidades</a>
+                </div>
+            </div>
+            
+            <!-- SLIDE 4 -->
+            <div class="carousel-slide" style="background: linear-gradient(rgba(0, 74, 141, 0.7), rgba(0, 74, 141, 0.7)), url('img/4.png') center/cover;">
+                <div class="carousel-content">
+                    <h2>Educação de Qualidade</h2>
+                    <p>Metodologias inovadoras e formação completa para o sucesso profissional</p>
+                    <a href="graduacao.html" class="carousel-btn">Conheça nossa metodologia</a>
+                </div>
+            </div>
+        </div>
+        
+        <button class="carousel-control carousel-prev">&#10094;</button>
+        <button class="carousel-control carousel-next">&#10095;</button>
+        
+        <div class="carousel-indicators">
+            <div class="carousel-indicator active" data-slide="0"></div>
+            <div class="carousel-indicator" data-slide="1"></div>
+            <div class="carousel-indicator" data-slide="2"></div>
+            <div class="carousel-indicator" data-slide="3"></div>
+        </div>
+    </section>
+
+    <!-- Seção de boas-vindas -->
+    <section class="welcome-section">
+        <div class="container">
+            <h2>Bem-vindo ao Portal de Educação do Senac</h2>
+            <p>Há mais de sete décadas, o Senac é referência em educação profissional, formando gerações de profissionais que fazem a diferença no mercado de trabalho. Nossa missão é proporcionar uma educação de qualidade, alinhada às necessidades do setor produtivo e comprometida com o desenvolvimento social.</p>
+            <p>Explore nossos cursos e descubra como podemos ajudar você a construir uma carreira de sucesso.</p>
+        </div>
+    </section>
+
+   <!-- Seção de vídeo com fallback -->
+<section class="video-section">
+    <div class="container">
+        <h2>Conheça o Senac</h2>
+        <div class="video-container">
+            <div id="video-wrapper">
+                <!-- Vídeo principal -->
+                <!-- Video principal -->
+<div class="video-embed" id="local-video">
+    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+        <video 
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" 
+            controls 
+            title="Video Institutional Senac"
+            onerror="showVideoFallback()">
+            <source src="/video/Conheça a Nova Faculdade de Tecnologia e Inovação Senac-DF - Senac DF (720p, h264, youtube).mp4" type="video/mp4">
+            <source src="/site-faculdade/video/Conheça a Nova Faculdade de Tecnologia e Inovação Senac-DF - Senac DF (720p, h264, youtube).mp4" type="video/webm">
+            Seu navegador não suporta a reprodução de vídeos.
+        </video>
+    </div>
+</div>
+                </div>
+                
+                <!-- Fallback caso o YouTube falhe -->
+                <div class="video-fallback" id="video-fallback" style="display: none;">
+                    <div class="fallback-content">
+                        <div class="fallback-icon">📹</div>
+                        <h3>Vídeo Institucional</h3>
+                        <p>Para assistir ao nosso vídeo institucional, <a href="https://www.youtube.com/watch?v=6YCn1bVsMMI" target="_blank">clique aqui</a></p>
+                        <button onclick="retryVideo()" class="retry-btn">Tentar carregar novamente</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="video-description">
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+.video-fallback {
+    background: linear-gradient(135deg, var(--primary-color), #00264d);
+    color: white;
+    padding: 60px 30px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.fallback-content h3 {
+    margin: 20px 0 10px;
+    font-size: 24px;
+}
+
+.fallback-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.retry-btn {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.retry-btn:hover {
+    background-color: #e05a00;
+}
+
+.fallback-content a {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+</style>
+
+<script>
+function showVideoFallback() {
+    document.getElementById('youtube-video').style.display = 'none';
+    document.getElementById('video-fallback').style.display = 'block';
+}
+
+function retryVideo() {
+    document.getElementById('video-fallback').style.display = 'none';
+    document.getElementById('youtube-video').style.display = 'block';
+    
+    // Recarrega o iframe
+    const iframe = document.querySelector('#youtube-video iframe');
+    iframe.src = iframe.src;
+}
+</script>
+    </div>
+</section>
+    <!-- Seção de cards de navegação -->
+    <section class="navegacao-cards">
+        <div class="container">
+            <h2>Nossos Cursos</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <h3>Graduação</h3>
+                    <p>Cursos de bacharelado, licenciatura e tecnólogo para formar profissionais completos.</p>
+                    <a href="graduacao.html" class="card-btn">Ver Cursos</a>
+                </div>
+                <div class="card">
+                    <h3>Pós-Graduação</h3>
+                    <p>Especializações, MBA, mestrado e doutorado para aprofundar seus conhecimentos.</p>
+                    <a href="pos-graduacao.html" class="card-btn">Ver Cursos</a>
+                </div>
+                <div class="card">
+                    <h3>Cursos Livres</h3>
+                    <p>Cursos de curta duração para desenvolvimento de habilidades específicas.</p>
+                    <a href="cursos-livres.html" class="card-btn">Ver Cursos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para o vídeo -->
+    <div class="modal" id="video-modal">
+        <div class="modal-content" style="max-width: 800px;">
+            <div class="modal-header">
+                <h3 class="modal-title">Vídeo Institucional - Senac</h3>
+                <button class="close-modal" id="close-video-modal">&times;</button>
+            </div>
+            <div style="padding: 20px 0;">
+                <!-- Espaço para o vídeo do YouTube ou Vimeo -->
+                <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+                    <iframe 
+                        src="https://www.youtube.com/embed/VIDEO_ID" 
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <p style="margin-top: 20px; text-align: center;">Conheça a história, missão e valores do Senac, uma instituição que há mais de 70 anos transforma vidas através da educação.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sobre o Senac</h4>
+                    <ul>
+                        <li><a href="#">Nossa História</a></li>
+                        <li><a href="#">Missão e Valores</a></li>
+                        <li><a href="#">Unidades</a></li>
+                        <li><a href="#">Trabalhe Conosco</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Cursos</h4>
+                    <ul>
+                        <li><a href="graduacao.html">Graduação</a></li>
+                        <li><a href="pos-graduacao.html">Pós-Graduação</a></li>
+                        <li><a href="cursos-livres.html">Cursos Livres</a></li>
+                        <li><a href="#">Educação a Distância</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><a href="contato.html">Fale Conosco</a></li>
+                        <li><a href="contato.html">Ouvidoria</a></li>
+                        <li><a href="contato.html">Tire suas Dúvidas</a></li>
+                        <li><a href="contato.html">Agende uma Visita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Dev_CalebeGiordano - Todos os direitos reservados </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/carousel.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
